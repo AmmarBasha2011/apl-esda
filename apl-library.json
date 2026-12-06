@@ -1,0 +1,20 @@
+{
+  "name": "esda",
+  "package": "esda",
+  "version": "1.0.0",
+  "title": "مكتبة esda — مكتبة esda للغة APL للغة APL",
+  "description": "مكتبة esda للغة APL. كلمات عربية للغة APL تلف حزمة esda.",
+  "entry": "esda_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "esda"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "esda"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-esda"
+}
